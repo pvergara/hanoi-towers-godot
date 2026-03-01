@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://dx55eoimfu11a"]
+
+[ext_resource type="Texture2D" uid="uid://cw0s2x4lqaeb3" path="res://assets/tower.png" id="1_tower"]
+[ext_resource type="Texture2D" uid="uid://cd7dvqlb01hc" path="res://assets/disk1.png" id="2_disk1"]
+[ext_resource type="Texture2D" uid="uid://dvp5jw6tejxur" path="res://assets/disk2.png" id="3_disk2"]
+[ext_resource type="Texture2D" uid="uid://dt7y3x8k8ce31" path="res://assets/disk3.png" id="4_disk3"]
+[ext_resource type="Texture2D" uid="uid://c5sfxq7jfrbcf" path="res://assets/disk4.png" id="5_disk4"]
+[ext_resource type="Texture2D" uid="uid://dtadwtlni5vo5" path="res://assets/disk5.png" id="6_disk5"]
+[ext_resource type="Texture2D" uid="uid://vdbu6oowtss" path="res://assets/selector.png" id="7_selector"]
+
+[node name="Node2D" type="Node2D" unique_id=1866256326]
+
+[node name="Tower1" type="Sprite2D" parent="." unique_id=69586331]
+position = Vector2(200, 408)
+texture = ExtResource("1_tower")
+
+[node name="Disk5" type="Sprite2D" parent="Tower1" unique_id=218622596]
+position = Vector2(0, 60)
+texture = ExtResource("6_disk5")
+
+[node name="Disk4" type="Sprite2D" parent="Tower1" unique_id=1191683671]
+position = Vector2(0, 20)
+texture = ExtResource("5_disk4")
+
+[node name="Disk3" type="Sprite2D" parent="Tower1" unique_id=1232635459]
+position = Vector2(0, -20)
+texture = ExtResource("4_disk3")
+
+[node name="Disk2" type="Sprite2D" parent="Tower1" unique_id=151697031]
+position = Vector2(0, -60)
+texture = ExtResource("3_disk2")
+
+[node name="Disk1" type="Sprite2D" parent="Tower1" unique_id=651409735]
+position = Vector2(0, -100)
+texture = ExtResource("2_disk1")
+
+[node name="Selector" type="Sprite2D" parent="Tower1" unique_id=51346469]
+position = Vector2(0, -260)
+texture = ExtResource("7_selector")
+
+[node name="Tower2" type="Sprite2D" parent="." unique_id=809628956]
+position = Vector2(560, 408)
+texture = ExtResource("1_tower")
+
+[node name="Tower3" type="Sprite2D" parent="." unique_id=1275766351]
+position = Vector2(920, 408)
+texture = ExtResource("1_tower")
